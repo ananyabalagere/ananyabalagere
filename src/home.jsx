@@ -1,6 +1,6 @@
 import './App.css'
 import { Link } from 'react-router-dom'
-import me from './me_in_brooklyn.jpeg'
+import me from './me_in_san_diego.jpeg'
 import githubLogo from './icons/github.svg';
 import linkedinLogo from './icons/linkedin.svg';
 import cv from './AnanyaBalagere2026.pdf'
