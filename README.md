@@ -1,2 +1,2 @@
-# ananya balagere's personal website
-in progress
+# Ananya Balagere
+computer science student!
