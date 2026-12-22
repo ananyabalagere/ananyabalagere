@@ -34,19 +34,23 @@ function Home() {
         <p>EDUCATION</p>
         <p>University of California, San Diego: (Expected graduation: 2028)</p>
         <div className='education'>
-          <p fontweight='bolder'>Master of Science, Computer Science</p>
+          <p>M.S. Computer Science</p>
         Sings with the La Jolla Symphony and Chorus
         </div>
         <p>University of California, Santa Cruz: (2022-2026)</p>
         <div className='education'> 
-          <p>Bachelor of Science, Computer Science</p>
-          <p>Bachelor of Science, Mathematical Theory and Computation</p>
+          <p>B.S. Computer Science</p>
+          <p>B.S. Mathematical Theory and Computation</p>
           Undergraduate Thesis: <a href={thesis} target='_blank' rel='noopener noreferrer'>Schrödinger’s Equation as an Introduction to Quantum Mechanics</a>
-          <br/>Sang with the UCSC Chamber Singers
+          <br/>Contributed to projects in Dr. Peter Alvaro's lab.
+          <br/>Designed a command and data subsystem for a lunar rover at NASA.
+          <br/>Tutored computer science and mathematics.
+          <br/>Sang with the UCSC Chamber Singers and Opera department.
+          <br/>Built robots with Slugbotics.
         </div>
         <p>Lynbrook High School (2018-2022)</p>
-        <><br /></>
-        <p>EXPERIENCE</p>
+
+        <p style={{ paddingTop: '20px' }}>EXPERIENCE</p>
         <p>Amazon (2x)</p>
         <div className='experience'>
           <p>Software Development Engineer Intern, June - September 2026</p>
