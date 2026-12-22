@@ -4,6 +4,7 @@ import me from './me_in_san_diego.jpeg'
 import githubLogo from './icons/github.svg';
 import linkedinLogo from './icons/linkedin.svg';
 import cv from './AnanyaBalagere2026.pdf'
+import thesis from './Thesis.pdf'
 
 function Home() {
   return (
@@ -13,7 +14,7 @@ function Home() {
       <img src={me} className='me'/>
         <div className='intro'>
           <p> Hello! I'm Ananya Balagere, and I'm a graduate student at UCSD studying Computer Science.
-            I enjoy networked systems, art, and learning new things.
+            <br/> I enjoy networked systems, mathematics, and music.
           </p>
           <p>Email: abalagere@ucsd.edu</p>
           <div className='links'>
@@ -33,12 +34,15 @@ function Home() {
         <p>EDUCATION</p>
         <p>University of California, San Diego: (Expected graduation: 2028)</p>
         <div className='education'>
-          <p>Master of Science, Computer Science</p>
+          <p fontweight='bolder'>Master of Science, Computer Science</p>
+        Sings with the La Jolla Symphony and Chorus
         </div>
         <p>University of California, Santa Cruz: (2022-2026)</p>
         <div className='education'> 
           <p>Bachelor of Science, Computer Science</p>
           <p>Bachelor of Science, Mathematical Theory and Computation</p>
+          Undergraduate Thesis: <a href={thesis} target='_blank' rel='noopener noreferrer'>Schrödinger’s Equation as an Introduction to Quantum Mechanics</a>
+          <br/>Sang with the UCSC Chamber Singers
         </div>
         <p>Lynbrook High School (2018-2022)</p>
         <><br /></>
